@@ -153,10 +153,12 @@ All results apply to our build.
 ## Watch jig
 
 [d4i-watch-jig.stl](models/d4i-watch-jig.stl) is the holder body used for the watch.
+The model has been turned base down and placed at Z=0, so it opens upright.
+Its shape and size are unchanged. Its X×Y×Z dimensions are about 46×24×76.63 when imported in millimetres.
 The file is 156,884 bytes. SHA-256:
 
 ```text
-2046c6c5199e0bfbb4e9be70ce5b89bee4ed83f5b6b6dddf08bea3e36e575dcb
+9edb59431dbd7f1aa2814e416d9d0e2561918ebcc8b9b2a0f21b0b80fe1d7d8d
 ```
 
 The STL does not reliably specify units. Before printing, check the scale in your slicer against your watch.
